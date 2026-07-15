@@ -1,0 +1,26 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# AWS credentials
+.aws/
+credentials
+
+# VS Code and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated reports and logs
+*.log
+reports/
